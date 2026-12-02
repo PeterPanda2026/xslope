@@ -65,9 +65,15 @@ Full strength-reduction searches on the new meshes, against the locked values:
 | Griffiths | quad8 | 1.379 | 1.3867 | +0.6 % |
 | Griffiths example 2 | quad8 | 1.347 | 1.3469 | -0.0 % |
 | Hoek-Brown slope | tri6 | 1.166 | 1.1656 | -0.0 % |
+| COMBO-1 | tri6 | 1.262 | 1.2695 | +0.6 % |
+| Non-circular slope | tri6 | 1.591 | at least 1.5875 | see note |
 
 Apart from the quad4 locking demonstration (+3.2 %), every row is within 1.7 %
-of the locked value; 13 of 18 are within the suite's 0.01 tolerance.
+of the locked value; 14 of the 19 rows with a single value are within the
+suite's 0.01 tolerance. On the non-circular slope the search returned only a
+lower bound (FS of at least 1.5875); the locked 1.591 lies above it, so the two
+agree, but the run did not pin the value down. RS2-62a (about 12,700 elements,
+the largest model) is still running and will be added when it finishes.
 Differences of this size are normal between two meshes of the same requested
 size. The linear quad4 and tri3 rows demonstrate volumetric locking (a factor of
 safety that reads high); both meshers show it.
