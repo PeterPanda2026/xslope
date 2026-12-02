@@ -171,6 +171,10 @@ This is a modified copy of xslope, distributed under the same licence
   structured grids where `quad_style='structured'` finds a zone that can be swept.
   Meshes are not node-for-node identical to the old ones, so element counts and
   results differ slightly from figures printed for the original.
+* **Licence file.** LICENSE.txt is the standard text of the Apache License 2.0,
+  the licence named in every source file header. The original repository's
+  LICENSE.txt carried an edited version of that text. The copyright notice
+  stays in NOTICE and in the file headers.
 * **Links and contacts.** Repository links point at this copy, and personal
   contact details were removed.
 
