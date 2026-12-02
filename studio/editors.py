@@ -1,3 +1,5 @@
+# Modified from the original xslope: a docstring was reworded.
+
 """Input editors — modal dialogs launched from the Inputs tree (Phase 2).
 
 Each editable ``slope_data`` category has a small ``CategoryEditor`` that builds a
@@ -8960,8 +8962,8 @@ class TransientDialog(QDialog):
     def _series_value_unit(self, plotted):
         """The unit label for the series plot's y-axis, given the series names on it.
 
-        A series drives whatever boundary names it, and the two kinds do not share a
-        dimension: a head series is a length, a flux series a Darcy velocity. So the
+        A series drives whatever boundary names it, and the two kinds have different
+        dimensions: a head series is a length, a flux series a Darcy velocity. So the
         axis is labeled from the bindings — the k unit when every bound series on the
         plot is a flux, the length unit when none of them is, and nothing at all when
         the plot carries both (one axis, two dimensions, no honest label)."""

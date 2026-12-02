@@ -1926,7 +1926,7 @@ def load_slope_data(filepath, dest=None, overwrite=False):
             break  # No more profile lines
         
         # Read mat_id from B5 (row 4, column 1) for this profile line
-        # Convert from 1-based to 0-based for internal use
+        # Convert from 1-based to 0-based indexing
         try:
             mat_id_val = profile_df.iloc[mat_id_row, y_col]
             if pd.isna(mat_id_val):

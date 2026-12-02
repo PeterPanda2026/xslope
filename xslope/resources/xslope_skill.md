@@ -2330,7 +2330,7 @@ print(nm["D"], {s: d["D"] for s, d in nm["directions"].items()})
    a thickness or base elevation, γ, and strength. If the problem seems to need one and does not
    describe one, ask; never supply it silently.
 
-5. **Extend the geometry far enough horizontally.** The flat ground sections must run well beyond the slope on both sides so that every trial failure surface daylights on the ground surface inside the model — never at a vertical model edge. Rule of thumb: extend each flat at least ~2× the slope height beyond the toe and beyond the crest, and farther for deep circles tangent to the base. **Do not copy the width shown in the source diagram** — it is usually cropped to the area of interest, not the full domain needed for the search. If the critical surface reaches the left/right boundary, widen the geometry and re-run.
+5. **Extend the geometry far enough horizontally.** The flat ground sections must run well beyond the slope on both sides so that every trial failure surface daylights on the ground surface inside the model — never at a vertical model edge. Rule of thumb: extend each flat at least ~2× the slope height beyond the toe and beyond the crest, and farther for deep circles tangent to the base. **Avoid reusing the width shown in the source diagram** — it is usually cropped to the area of interest, not the full domain needed for the search. If the critical surface reaches the left/right boundary, widen the geometry and re-run.
    Three limits on this rule. It extends the model **sideways only, never downward** — the base
    elevation comes from the described geometry (guideline 4), and no amount of search room is a
    reason to put soil under it. Where the base sits AT the toe elevation, it does not extend past
