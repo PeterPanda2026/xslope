@@ -19,6 +19,12 @@ Passed on the new mesher:
 | `pile_symmetry_check`, `pile_capacity_check`, `beam_element_check` | Pile elements |
 | `flow_recovery_check` | Gradient and Darcy velocity reproduce a linear field exactly on all element types |
 | `audit_engine_check` | Engine audit, including meshed models |
+| `joint_element_check` | Interface elements against closed-form results: direct shear, block on a plane, pullout, infinite slope, residual strength, dilation |
+| `pile_hinge_end_check`, `elastic_base_check`, `face_load_check`, `fem_guards_check` | Pile end conditions, elastic foundations, face loads, FEM input guards |
+
+Also failing on the original gmsh version on the same computer, so not caused by
+the mesher: `fem_1d_details_check` (a locked last-digit value), `joint_surfaces_check`
+(needs the PySide6 desktop library) and `joint_mesh_check` leg i.
 
 Expected to differ: checks that compare against gmsh's exact element counts or
 stored gmsh mesh files (`joint_mesh_check` leg i, `joint_end_snap_check`, the
@@ -50,7 +56,18 @@ Full strength-reduction searches on the new meshes, against the locked values:
 | Griffiths | quad9 | 1.402 | 1.4258 | +1.7 % |
 | Griffiths, locking demonstration | tri3 | 1.762 | 1.7539 | -0.5 % |
 | Griffiths 6, full water | tri6 | 1.867 | 1.8672 | +0.0 % |
+| VP106 free mesh | tri6 | 1.578 | 1.5781 | +0.0 % |
+| Multiple layers | quad8 | 1.132 | 1.1324 | +0.0 % |
+| Torggler 3b, plate | tri6 | 1.743 | 1.7430 | +0.0 % |
+| FEM-3 block wall, grid | tri6 | 1.5156 | 1.5391 | +1.5 % |
+| FEM-4 piles | tri6 | 1.363 | 1.3633 | +0.0 % |
+| FEM-5 rock joints, slab | tri6 | 1.199 | 1.1992 | +0.0 % |
+| Griffiths | quad8 | 1.379 | 1.3867 | +0.6 % |
+| Griffiths example 2 | quad8 | 1.347 | 1.3469 | -0.0 % |
+| Hoek-Brown slope | tri6 | 1.166 | 1.1656 | -0.0 % |
 
+All rows except the two linear-element locking demonstrations fall within
+about 1.5 % of the locked value; 12 of 18 are within the suite's 0.01 tolerance.
 Differences of this size are normal between two meshes of the same requested
 size. The linear quad4 and tri3 rows demonstrate volumetric locking (a factor of
 safety that reads high); both meshers show it.
