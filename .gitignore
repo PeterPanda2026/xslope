@@ -1,0 +1,16 @@
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Optional compiled kernel, built locally by setup_kernel.py
+xslope/_fem_kernel.c
+xslope/_fem_kernel*.so
+xslope/_fem_kernel*.pyd
+
+# Excel lock files
+~$*.xlsx

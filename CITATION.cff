@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: xslope
+abstract: >-
+  Open-source Python package for integrated seepage and slope stability
+  analysis, combining limit equilibrium methods, finite element seepage, and
+  finite element slope stability (shear strength reduction).
+type: software
+authors:
+  - family-names: Jones
+    given-names: Norman L.
+    affiliation: Brigham Young University
+version: 1.0.0
+date-released: '2026-10-11'
+license: Apache-2.0
+repository-code: "https://github.com/njones61/xslope"
+url: "https://xslope.org"
+doi: 10.5281/zenodo.23303432
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20709269
+    description: The concept DOI, resolving to the latest released version.
+  - type: doi
+    value: 10.5281/zenodo.23303432
+    description: The version DOI for 1.0.0.
+preferred-citation:
+  type: article
+  title: "xslope: An open, validated Python package and desktop application for integrated seepage and slope stability analysis"
+  authors:
+    - family-names: Jones
+      given-names: Norman L.
+      affiliation: Brigham Young University
+    - family-names: Williams
+      given-names: Gustavious P.
+  journal: SoftwareX
+  volume: 36
+  start: 103018
+  year: 2026
+  doi: 10.1016/j.softx.2026.103018
+keywords:
+  - slope stability
+  - seepage
+  - limit equilibrium
+  - finite element
+  - shear strength reduction
+  - geotechnical engineering
